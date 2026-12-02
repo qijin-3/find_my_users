@@ -437,6 +437,13 @@ export const sitelists = [
     "slug": "v2ex",
     "date": "2025-08-18T02:15:49.807Z",
     "lastModified": "2025-08-18T02:15:49.807Z"
+  },
+  {
+    "name_zh": "BotsTest 机器人与具身智能资源目录",
+    "name_en": "BotsTest",
+    "slug": "botstest",
+    "date": "2026-12-02T03:57:24.638Z",
+    "lastModified": "2026-12-02T03:57:24.638Z"
   }
 ]
 
@@ -611,6 +618,25 @@ export const sitesBySlug = {
     "expectedExposure": "not_evaluated",
     "rating_zh": "似乎已经停止维护",
     "rating_en": "It seems that the maintenance has stopped."
+  },
+  "botstest": {
+    "name_zh": "BotsTest 机器人与具身智能资源目录",
+    "name_en": "BotsTest",
+    "description_zh": "面向机器人与具身智能的公开资源目录，收录机器人本体、开发工具、模型、数据集与评测基准。",
+    "description_en": "A public robotics and embodied AI directory for robot platforms, developer tools, models, datasets, and benchmarks.",
+    "status": "running",
+    "type": "tool_navigation",
+    "region": "global",
+    "url": "https://botstest.com/",
+    "submitMethod": "site_form",
+    "submitUrl": "https://botstest.com/submit/",
+    "submitRequirements_zh": "通过站内表单填写资源名称、原始网址、简介、分类和联系邮箱。接受已公开的机器人及具身智能资源。",
+    "submitRequirements_en": "Use the submission form with a title, original URL, short description, category, and contact email. Public robotics and embodied AI resources are eligible.",
+    "review": "Y",
+    "reviewTime": "unknown",
+    "expectedExposure": "not_evaluated",
+    "rating_zh": "Community 收录方案免费；付费方案可选。浏览目录无需注册。未评测收录后的曝光。",
+    "rating_en": "The Community listing is free, with optional paid plans. The directory is publicly browsable. Listing exposure was not evaluated."
   },
   "chinese-indie-projects-list": {
     "name_zh": "中国独立开发者项目列表",
